@@ -1,0 +1,29 @@
+# Advanced AI requirements for state-of-the-art lens flare removal
+
+# Core requirements (from requirements.txt)
+opencv-python>=4.8.0
+numpy>=1.24.0
+scipy>=1.10.0
+scikit-image>=0.21.0
+Pillow>=10.0.0
+torch>=2.0.0
+torchvision>=0.15.0
+tqdm>=4.65.0
+matplotlib>=3.7.0
+
+# Stable Diffusion Inpainting
+diffusers>=0.21.0
+transformers>=4.30.0
+accelerate>=0.20.0
+safetensors>=0.3.1
+
+# Segment Anything Model (SAM) for better mask detection
+segment-anything @ git+https://github.com/facebookresearch/segment-anything.git
+
+# Additional AI models
+omegaconf>=2.3.0
+einops>=0.6.0
+kornia>=0.7.0
+
+# Optional: For CUDA acceleration
+# xformers>=0.0.20  # Uncomment for memory-efficient attention
